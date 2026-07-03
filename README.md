@@ -222,9 +222,6 @@ After running `predict.py`, the script:
 4. Displays the AI prediction with a confidence percentage
 5. Saves the result as `result_prediction.png`
 
-### 🔗 Dataset
-
-The training dataset is based on the [Garbage Classification](https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification) dataset available on Kaggle.
 
 ### 🛠️ Tech Stack
 
